@@ -2,6 +2,8 @@
 
 Una aplicación de escritorio desarrollada con Flet para gestionar y procesar archivos CSV del sistema LCC HUB. Permite ordenar columnas según un estándar definido y comparar archivos CSV para detectar diferencias.
 
+![alt text](assets/Buscador_app.png)
+
 ## 🚀 Características
 
 - **Ordenamiento de Columnas**: Reorganiza las columnas de un archivo CSV según un orden predefinido que coincide con el estándar de LCC HUB
